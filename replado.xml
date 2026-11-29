@@ -8,7 +8,7 @@
   <Privileged>false</Privileged>
   <Support>https://replado.com/de/installation/</Support>
   <Project>https://replado.com</Project>
-  <Overview>KI-Assistent für Kundenmails: Replado liest Ihr Postfach, ordnet jede Anfrage ein und schreibt einen Antwortentwurf mit Daten aus Shop und Warenwirtschaft. Ohne Lizenz läuft die Testversion: alles testbar, gesendet wird nichts. Den Einrichtungscode für das erste Konto zeigt das Protokoll des Containers.</Overview>
+  <Overview>AI assistant for customer emails: Replado reads your mailbox, sorts every request and writes a reply draft with data from your shop and ERP system. Proprietary software, license required. Without a license it runs as a free trial: everything can be tested, nothing is sent. The setup code for the first account is shown in the container log. KI-Assistent für Kundenmails: Replado liest Ihr Postfach, ordnet jede Anfrage ein und schreibt einen Antwortentwurf mit Daten aus Shop und Warenwirtschaft. Proprietäre Software, Lizenz erforderlich. Ohne Lizenz läuft die Testversion: alles testbar, gesendet wird nichts. Den Einrichtungscode für das erste Konto zeigt das Protokoll des Containers.</Overview>
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/replado/replado-unraid/main/replado.xml</TemplateURL>
